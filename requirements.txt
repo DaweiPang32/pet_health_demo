@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+gradio==4.*
+pillow
+opencv-python
+tqdm
+pydantic==1.10.15
+sentence-transformers
+faiss-cpu==1.8.0.post1

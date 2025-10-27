@@ -1,0 +1,14 @@
+# venv & caches
+venv/
+__pycache__/
+*.pyc
+
+# data & artifacts
+data_pets/
+*.pt
+kb.faiss
+kb_text.txt
+kb_meta.txt
+
+# OS
+.DS_Store
